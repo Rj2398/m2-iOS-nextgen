@@ -428,36 +428,36 @@ const Manage = ({navigation}) => {
     <>
       {/* Grades Status Toggle */}
       <ScrollView style={{height: '90%'}}>
-        <View style={styles.statusToggleContainer}>
-          <Loader visible={loadingDepartments} />
-          <Text style={styles.statusToggleText}>
-            {t('manageSchool.grades')}
-          </Text>
-          {/* Custom Switch Button for Store Status */}
-          <View style={styles.itemStatusContainer2}>
-            <CustomSwitchButton
-              value={schoolManageActive}
-              onValueChange={() =>
-                setSchoolManageActive(previousState => !previousState)
-              }
-              activeColor={colors.greenActive}
-              inactiveColor={colors.textLightGrey}
-            />
-            <Text
-              style={[
-                styles.statusToggleActiveText,
-                {
-                  color: schoolManageActive
-                    ? colors.black
-                    : colors.textLightGrey,
-                },
-              ]}>
-              {schoolManageActive
-                ? t('manageSchool.active')
-                : t('manageSchool.inactive')}
-            </Text>
-          </View>
-        </View>
+        // <View style={styles.statusToggleContainer}>
+        //   <Loader visible={loadingDepartments} />
+        //   <Text style={styles.statusToggleText}>
+        //     {t('manageSchool.grades')}
+        //   </Text>
+        //   {/* Custom Switch Button for Store Status */}
+        //   <View style={styles.itemStatusContainer2}>
+        //     <CustomSwitchButton
+        //       value={schoolManageActive}
+        //       onValueChange={() =>
+        //         setSchoolManageActive(previousState => !previousState)
+        //       }
+        //       activeColor={colors.greenActive}
+        //       inactiveColor={colors.textLightGrey}
+        //     />
+        //     <Text
+        //       style={[
+        //         styles.statusToggleActiveText,
+        //         {
+        //           color: schoolManageActive
+        //             ? colors.black
+        //             : colors.textLightGrey,
+        //         },
+        //       ]}>
+        //       {schoolManageActive
+        //         ? t('manageSchool.active')
+        //         : t('manageSchool.inactive')}
+        //     </Text>
+        //   </View>
+        // </View>
 
         {grades?.length === 0 ? (
           <View style={styles.noDataContainer}>
@@ -495,8 +495,8 @@ const Manage = ({navigation}) => {
                       styles.statusDot,
                       {
                         backgroundColor: colors.dotOrange,
-                        marginLeft: 100,
                         marginRight: 5,
+                        marginLeft: 110,
                       },
                     ]}
                   />
@@ -513,14 +513,14 @@ const Manage = ({navigation}) => {
                 </View>
               </View>
 
-              <View style={styles.itemStatusContainer}>
-                <CustomSwitchButton
-                  value={grade.isActive === true}
-                  onValueChange={() => toggleGradeStatus(grade.id, grade)}
-                  activeColor={colors.greenActive}
-                  inactiveColor={colors.textLightGrey}
-                />
-              </View>
+              // <View style={styles.itemStatusContainer}>
+              //   <CustomSwitchButton
+              //     value={grade.isActive === true}
+              //     onValueChange={() => toggleGradeStatus(grade.id, grade)}
+              //     activeColor={colors.greenActive}
+              //     inactiveColor={colors.textLightGrey}
+              //   />
+              // </View>
             </View>
           ))
         )}
